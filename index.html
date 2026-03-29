@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>My little soda pod</title>
+</head>
+
+<body>
+    <h1>Light bulb project</h1>
+    <p id="status">--</p>
+    <img id="bulb" src="image/off.PNG" alt=""><br><br><br><br><br>
+    <button onclick="switchOn()">switch on</button>
+    <button onclick="switchOff()">switch off</button><br><br>
+    <p>design by John Doe</p>
+</body>
+<script>
+    function switchOn() {
+        document.getElementById('status').innerHTML = "Mee Pate P"
+        document.getElementById('bulb').src = "image/on.PNG"
+    }
+    function switchOff() {
+        document.getElementById('status').innerHTML = "Mee Linn P"
+        document.getElementById('bulb').src = "image/off.PNG"
+    }
+</script>
+
+</html>
